@@ -6,6 +6,110 @@ These offers are available to most U.S. residents with no state-level restrictio
 For offers that are limited to specific states (e.g. Colorado), see:
 → [Geo-Restricted Personal Bank Accounts](../personal-bank-geo/)
 
+<a id="sharonview"></a>
+## 💸 Sharonview Federal Credit Union — $200 Checking Referral 🔥🔥🔥
+
+**Nationwide / OOS friendly (DPs) • Unlimited Referrals • No expiration date announced**
+
+> 🔺 **Quick Summary**
+>
+> - **Total Bonus:** $200 for new member + $200 for referrer
+> - **Direct Deposit:** $1,000 in aggregate
+> - **Debit Card:** 15 posted purchases
+> - **Monthly Fee:** $0 with Essential Checking
+> - **ChexSystems / EWS / Credit Pull:** No pulls reported
+> - **Credit Card Funding:** Up to $250 (purchase DPs)
+> - **Qualification Period:** 60 days
+> - **Account Maintenance:** 120 days
+
+**Apply here:**  
+👉 [Sharonview FCU Referral Offer](https://www.sharonview.org/refer)
+
+**Referral Code: `WA-0139239`**
+
+### 💰 How to Earn the $200 Bonus (Step-by-Step)
+
+**Step 1 — Join the American Consumer Council (ACC) for free**
+
+- Go to [American Consumer Council – Join Now](https://americanconsumercouncil.org/join-now/).
+- Select Individual Lifetime Membership.
+- Enter promo code `SFCU` and click Apply to waive the $15 membership fee.
+- Save the membership certificate received by email.
+
+**Step 2 — Apply for Sharonview FCU membership**
+
+- [Start your application](https://apply.sharonview.org/account-opening).
+- Select Carolina Consumer Council as your membership eligibility option if eligible.
+- Open **Essential Checking** and **Regular Savings Share**.
+- Select Online Banking and Debit Card.
+- Driver's license and selfie verification are required.
+
+**Step 3 — Enter the Referral Code (Important)**
+
+On the final page of the application:
+
+- Expand **Account Promotions > Promotional/Referral Codes**.
+- Enter `WA-0139239` in the Referral Code field.
+- Leave the Promotion Code field blank.
+- Confirm that **1 CODE APPLIED** appears before submitting.
+
+**Step 4 — Fund both accounts within 7 calendar days**
+
+- Essential Checking: $25 minimum
+- Regular Savings Share: $5 minimum
+- Up to $250 in combined credit card funding is available.
+
+**Step 5 — Complete BOTH requirements within 60 days**
+
+- Receive at least $1,000 in aggregate direct deposits into Checking.
+- Complete 15 posted debit card purchases (online or in-store).
+
+> 💡 Regular ACH pushes from external banks have reportedly worked as direct deposits.
+>
+> No minimum amount per debit purchase is specified. ATM transactions are excluded. Initial account funding and internal transfers do not count toward the direct deposit requirement.
+
+**Step 6 — Receive your $200 bonus**
+
+- Bonus is paid within 60 days after meeting the qualification requirements.
+- DPs suggest bonuses may post on the first business day of the following month.
+- Both members must maintain their accounts in good standing for 120 days from the new member's account opening date.
+
+### 📌 Notes / Data Points
+
+- **My application DP (December 2026):**
+    - OOS applicant from Colorado.
+    - Joined ACC for free using promo code `SFCU`.
+    - Approved the same evening.
+    - Opened Essential Checking + Regular Savings Share.
+    - Funded $250 with a credit card ($245 Checking + $5 Savings).
+    - Funds were available immediately after approval and online banking enrollment.
+
+- **Nationwide eligibility:**  
+  Successful OOS approvals have been reported in multiple states through the ACC route. Membership eligibility still applies.
+
+- **Credit card funding:**  
+  Citi Double Cash, BofA Customized Cash Rewards, US Bank Triple Cash have reportedly coded as purchases.
+
+- **Referral code availability:**  
+  My own referral code became available approximately 1–2 days after account opening, call customer service to get referral code.
+
+- **Unlimited referrals:**
+    - $100 when your referred member opens and funds both accounts.
+    - Another $100 when they complete the DD and debit purchase requirements.
+    - No stated limit on the number of referrals.
+
+- **Churning:**  
+  Former members may qualify again after their accounts have been closed for at least 6 months, provided there were no previous losses to Sharonview.
+
+- **Customer service:** 1-800-462-4421.
+
+### 🔎 Official Terms
+
+https://www.sharonview.org/refer
+
+[← Back to Offers Index](../offers-index/)
+
+---
 <a id="lmcu"></a>
 ## 💸 Lake Michigan Credit Union Checking — $250 Referral 🔥🔥🔥  
 **Nationwide / OOS friendly** • **Expires July 31, 2026**
